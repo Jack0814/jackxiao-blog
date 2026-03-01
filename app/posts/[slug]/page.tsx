@@ -44,7 +44,7 @@ export default async function Post({ params }: { params: { slug: string } }) {
       {/* Article Content */}
       <article className="bg-white rounded-3xl p-8 md:p-12 shadow-sm border border-gray-100">
         <div 
-          className="prose-blog"
+          className="blog-content"
           dangerouslySetInnerHTML={{ __html: post.contentHtml }}
         />
       </article>

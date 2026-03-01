@@ -39,11 +39,11 @@ body {
 
 /* 卡片悬浮效果 */
 .card-hover {
-  @apply transition-all duration-300 ease-out;
+  transition: all 0.3s ease-out;
 }
 
 .card-hover:hover {
-  @apply shadow-lg -translate-y-1;
+  transform: translateY(-4px);
   box-shadow: 0 20px 40px -12px rgba(91, 131, 255, 0.25);
 }
 
@@ -58,49 +58,98 @@ body {
 /* 渐变背景按钮 */
 .btn-gradient {
   background: linear-gradient(135deg, #a8c0ff 0%, #6b8dd6 100%);
-  @apply transition-all duration-300;
+  transition: all 0.3s ease;
 }
 
 .btn-gradient:hover {
   background: linear-gradient(135deg, #8bb0ff 0%, #5b7dc6 100%);
-  @apply shadow-lg;
+  box-shadow: 0 10px 20px -5px rgba(91, 131, 255, 0.4);
 }
 
 /* 文章内容样式 */
-.prose-blog {
-  @apply prose prose-lg max-w-none;
+.blog-content h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 2rem;
 }
 
-.prose-blog h1 {
-  @apply text-4xl font-bold text-gray-900 mb-8;
+.blog-content h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
 }
 
-.prose-blog h2 {
-  @apply text-2xl font-semibold text-gray-800 mt-12 mb-4;
+.blog-content h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #374151;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
 }
 
-.prose-blog h3 {
-  @apply text-xl font-medium text-gray-700 mt-8 mb-3;
+.blog-content p {
+  color: #4b5563;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
 }
 
-.prose-blog p {
-  @apply text-gray-600 leading-relaxed mb-6;
+.blog-content ul, .blog-content ol {
+  color: #4b5563;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+  padding-left: 1.5rem;
 }
 
-.prose-blog code {
-  @apply bg-gray-100 text-primary-600 px-2 py-1 rounded text-sm;
+.blog-content li {
+  margin-bottom: 0.5rem;
 }
 
-.prose-blog pre {
-  @apply bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto;
+.blog-content code {
+  background: #f3f4f6;
+  color: #3b82f6;
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
 }
 
-.prose-blog a {
-  @apply text-primary-600 hover:text-primary-700 underline;
+.blog-content pre {
+  background: #1f2937;
+  color: #f9fafb;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin-bottom: 1.5rem;
 }
 
-.prose-blog blockquote {
-  @apply border-l-4 border-primary-300 pl-4 italic text-gray-600 my-6;
+.blog-content pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.blog-content a {
+  color: #3b82f6;
+  text-decoration: underline;
+}
+
+.blog-content a:hover {
+  color: #2563eb;
+}
+
+.blog-content blockquote {
+  border-left: 4px solid #93c5fd;
+  padding-left: 1rem;
+  font-style: italic;
+  color: #6b7280;
+  margin: 1.5rem 0;
+}
+
+.blog-content strong {
+  font-weight: 600;
+  color: #1f2937;
 }
 
 /* 流动动画背景 */

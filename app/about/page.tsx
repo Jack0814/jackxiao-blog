@@ -16,7 +16,7 @@ export default function About() {
 
       {/* Content */}
       <div className="bg-white rounded-3xl p-10 shadow-sm border border-gray-100">
-        <div className="prose-blog max-w-none">
+        <div className="blog-content">
           <h2>我是谁？</h2>
           <p>
             你好！我是 Jack，一个对技术充满热情的探索者。目前主要关注 <strong>AI</strong>、<strong>软件开发</strong> 以及 <strong>自动化</strong> 相关的领域。
