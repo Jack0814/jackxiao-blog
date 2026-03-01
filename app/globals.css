@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gradient-start: #a8c0ff;
+  --gradient-end: #3f2b96;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Poppins', system-ui, sans-serif;
+  background: linear-gradient(135deg, #f8faff 0%, #e8f0ff 100%);
+  min-height: 100vh;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #a8c0ff, #6b8dd6);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #8bb0ff, #5b7dc6);
+}
+
+/* 卡片悬浮效果 */
+.card-hover {
+  @apply transition-all duration-300 ease-out;
+}
+
+.card-hover:hover {
+  @apply shadow-lg -translate-y-1;
+  box-shadow: 0 20px 40px -12px rgba(91, 131, 255, 0.25);
+}
+
+/* 渐变文字 */
+.gradient-text {
+  background: linear-gradient(135deg, #a8c0ff 0%, #3f2b96 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 渐变背景按钮 */
+.btn-gradient {
+  background: linear-gradient(135deg, #a8c0ff 0%, #6b8dd6 100%);
+  @apply transition-all duration-300;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(135deg, #8bb0ff 0%, #5b7dc6 100%);
+  @apply shadow-lg;
+}
+
+/* 文章内容样式 */
+.prose-blog {
+  @apply prose prose-lg max-w-none;
+}
+
+.prose-blog h1 {
+  @apply text-4xl font-bold text-gray-900 mb-8;
+}
+
+.prose-blog h2 {
+  @apply text-2xl font-semibold text-gray-800 mt-12 mb-4;
+}
+
+.prose-blog h3 {
+  @apply text-xl font-medium text-gray-700 mt-8 mb-3;
+}
+
+.prose-blog p {
+  @apply text-gray-600 leading-relaxed mb-6;
+}
+
+.prose-blog code {
+  @apply bg-gray-100 text-primary-600 px-2 py-1 rounded text-sm;
+}
+
+.prose-blog pre {
+  @apply bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto;
+}
+
+.prose-blog a {
+  @apply text-primary-600 hover:text-primary-700 underline;
+}
+
+.prose-blog blockquote {
+  @apply border-l-4 border-primary-300 pl-4 italic text-gray-600 my-6;
+}
+
+/* 流动动画背景 */
+@keyframes flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-flow {
+  background-size: 200% 200%;
+  animation: flow 8s ease infinite;
+}
